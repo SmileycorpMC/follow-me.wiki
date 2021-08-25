@@ -20,7 +20,7 @@ FollowPlayerEvent.conditions is a map of all conditions added for the entity by 
 By setting the event to canceled the entity will no longer be scheduled to recieve/remove the following ai.
 
 ## **Examples:**
-### The following example will stop villagers with a career following you:
+**The following example will stop villagers with a career following you:**
 ```
 @SubscribeEvent
 public void onFollow(FollowPlayerEvent event) {
@@ -33,7 +33,7 @@ public void onFollow(FollowPlayerEvent event) {
 ```
 
 
-### The following will stop entities following you at night:
+**The following will stop entities following you at night:**
 ```
 @SubscribeEvent
 public void onFollow(FollowPlayerEvent event) {
@@ -44,7 +44,7 @@ public void onFollow(FollowPlayerEvent event) {
 ```
 
 
-### The following removes all datapack conditions if the entity is a child:
+**The following removes all datapack conditions if the entity is a child:**
 ```
 @SubscribeEvent
 public void onFollow(FollowPlayerEvent event) {
