@@ -1,4 +1,4 @@
-## *FollowPlayerEvent*
+## **FollowPlayerEvent**
  
 All versions after release 1.1.5 include the FollowPlayerEvent class.
 
