@@ -7,15 +7,15 @@ This event is fired on the FORGE event bus if an entity is in the config file, a
 
 ### **Entities:**
 
-FollowPlayerEvent.getEntityLiving() returns the entity that a player is attempting to get to follow them.
+`FollowPlayerEvent.getEntityLiving()` returns the entity that a player is attempting to get to follow them.
 
 ### **Players:**
 
-FollowPlayerEvent.player is a reference to the player that initiated the event. This can be changed to change which player the entity follows.
+`FollowPlayerEvent.player` is a reference to the player that initiated the event. This can be changed to change which player the entity follows.
 
 ### **Conditions:**
 
-FollowPlayerEvent.conditions is a map of all conditions added for the entity by the current datapack, with reference to their name, these can be removed or more conditions can be added. Adding conditions this way is generally not the best idea, in favor of either adding them in a datapack, or handling your own conditions in the event itself.
+`FollowPlayerEvent.conditions` is a map of all conditions added for the entity by the current datapack, with reference to their name, these can be removed or more conditions can be added. Adding conditions this way is generally not the best idea, in favor of either adding them in a datapack, or handling your own conditions in the event itself.
 
 ### **Canceling:**
 
