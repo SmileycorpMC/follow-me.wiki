@@ -1,6 +1,6 @@
 ## **FollowPlayerEvent**
  
-All versions after release 1.1.5 include the FollowPlayerEvent class.
+All versions after release 1.1.5 include the `FollowPlayerEvent class.`
 
 If you are a mod developer and would like to interact with followme this would be the main way of doing so.
 This event is fired on the FORGE event bus if an entity is in the config file, and before conditions are checked.
