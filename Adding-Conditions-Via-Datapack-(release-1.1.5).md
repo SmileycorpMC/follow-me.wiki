@@ -23,7 +23,7 @@ The following is an example of a conditions datapack:
 				"value": true
 			},
 			"not_adventure": {
-				"mode": "player_nbt",
+				"mode": "user_nbt",
 				"target": "playerGameType",
 				"type": "int",
 				"operation": "!=",
@@ -34,7 +34,7 @@ The following is an example of a conditions datapack:
 	"minecraft:villager": {
 		"conditions": {
 			"not_adventure": {
-				"mode": "player_nbt",
+				"mode": "user_nbt",
 				"target": "playerGameType",
 				"type": "int",
 				"operation": "!=",
@@ -185,15 +185,17 @@ In the above example the or condition returns true, if the villager doesn't have
 
 `"mode"` refers to the type of condition you wish to use.
 
-Valid types are `"entity_nbt"`, `"player_nbt"` , `"world_nbt"` , `"compare_nbt"` , `"and"` , `"or"` ,  `"nand"`, `"nor"` and `"xor"`.
+Valid types are `"entity_nbt"`, `"user_nbt"` , `"world_nbt"` , `"compare_nbt"` , `"and"` , `"or"` ,  `"nand"`, `"nor"` and `"xor"`.
+
+Prior to 1.1.6 use `"player_nbt"` instead of `"user_nbt"`.
 
 ### "entity_nbt"
 
 Gets a value from the entity nbt structure corresponding to `"target"` and compares it to `"value"` using `"Operation"`.
 
-### "player_nbt"
+### "user_nbt"
 
-Gets a value from the player nbt structure corresponding to`"target"` and compares it to `"value"` using `"Operation"`.
+Gets a value from the player/interacting entity nbt structure corresponding to`"target"` and compares it to `"value"` using `"Operation"`.
 
 ### "world_nbt"
 
